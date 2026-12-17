@@ -126,6 +126,7 @@ Tech Corner · 2026–2027
 - [GIMP](https://www.gimp.org/) - Free and open-source image editor, an alternative to Photoshop.
 - [ibis Paint X](https://ibispaint.com/) - Drawing app for phones and tablets.
 - [Photoshop](https://www.adobe.com/products/photoshop.html) - Image editor by Adobe.
+- [PixelArtHive](https://pixelarthive.com/) - Free browser tools for converting raster images to pixel art and scaling pixel sprites without blur.
 - [Procreate](https://procreate.com/) - Drawing app for iPad.
 
 ### Vector
