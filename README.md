@@ -170,6 +170,7 @@ Tech Corner · 2026–2027
 ### Interface design
 
 - [Figma](https://www.figma.com/) - Interface design tool.
+- [Kite (kite.new)](https://kite.new) - Agent-first design tool with full Figma-class editing where humans and agents work on one canvas, with a hosted MCP server.
 
 ### Whiteboards
 
