@@ -248,6 +248,7 @@ Tech Corner · 2026–2027
 ### Sound libraries
 
 - [Freesound](https://freesound.org/) - Free library of sound samples.
+- [SoundboardTap](https://soundboardtap.com/) - Trigger synthesized sound effects on a pad board and export individual cues as WAV files.
 
 ## 3D
 
